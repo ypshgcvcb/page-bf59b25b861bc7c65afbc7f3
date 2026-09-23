@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "48b9be99df7adbfc26ff730a",
+  "owner": "ypshgcvcb",
+  "repo": "page-bf59b25b861bc7c65afbc7f3",
+  "title": "斑马",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "bf59b25b861bc7c65afbc7f3",
+      "a": "斑马",
+      "b": "2027官方最新地址导航",
+      "entity": "斑马",
+      "brand": "斑马",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "84bdab0c32bd9983d49c1640c513698d4dd9fdbcbaa8469452f4d5a8ad32dcb3",
+      "content": {
+        "primary_entity": "斑马",
+        "keyword1": "斑马",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "斑马为不同设备提供多种客户端选择，按你的系统下载对应版本即可。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，从对应客户端开始配置斑马订阅。",
+          "AI_CLOSING_TITLE": "开始使用斑马",
+          "AI_DESCRIPTION": "，斑马提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 至 1000GB 流量，支持 3 台到 20 台设备同时在线，适配 Windows、macOS、Android、iOS 与路由器等平台，可按月付或年付灵活选择。",
+          "AI_FEATURES_INTRO": "从套餐定位、设备数量与订阅周期三个角度快速了解斑马。",
+          "AI_FEATURES_TITLE": "核心特点",
+          "AI_FEATURE_TEXT_1": "基础版适合个人轻度使用，旗舰版覆盖流媒体与游戏场景，团队版面向多设备协作。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版可 20 台同时在线，按设备规模选择对应档位。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，按周期付费更划算。",
+          "AI_FEATURE_TITLE_1": "套餐定位",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "按需求选择套餐，确认设备数量后依客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "使用指引",
+          "AI_HERO_INTRO": "斑马为多平台用户提供海外网络加速订阅，三档套餐覆盖个人娱乐、流媒体解锁与团队协作场景，客户端按设备类型选择，订阅支持月付与年付两种周期。",
+          "AI_HERO_SUBTITLE": "多平台订阅，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "月付年付两种周期可选",
+          "AI_HIGHLIGHT_3": "多平台客户端按设备选择",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，流量与设备数依次递增，按用量对比即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求、同时在线设备数量和是否需要流媒体或游戏加速，确定基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与客户端类型，确认你的系统与设备数在套餐范围内。",
+          "AI_STEP_TEXT_3": "打开对应客户端，按照客户端文档导入订阅配置，完成连接设置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "斑马加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "斑马套餐之间主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "差异集中在流量、设备数和线路：基础版 100GB 支持 3 台设备，旗舰版 300GB 支持 5 台并含 IPLC 专线，团队版 1000GB 支持 20 台并含 VIP 节点与定制路由。",
+          "AI_FAQ_QUESTION_2": "如何选择年付还是月付？",
+          "AI_FAQ_ANSWER_2": "短期试用可选月付，长期稳定使用年付更划算：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，折合每月低于月付价格。",
+          "AI_FAQ_QUESTION_3": "订阅可以同时在几台设备使用？",
+          "AI_FAQ_ANSWER_3": "基础版 3 台、旗舰版 5 台、团队版 20 台同时在线，超出数量会导致连接异常，按实际设备数选档即可。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端使用？",
+          "AI_FAQ_ANSWER_4": "在所选客户端中导入订阅链接，保存后更新节点列表并连接。不同客户端的导入入口略有差异，参照对应客户端文档操作。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供 1000GB 月流量、20 台设备同时在线、VIP 高带宽节点与企业定制路由，适合多成员协作或设备数量较多的办公场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hyebnic.cn",
+    "host": "hyebnic.cn"
+  },
+  "file_hashes": {
+    "index.html": "c3636e999a439e5928b1ce3e79e781684574e2cf81dc6bce27e4b881f20863cb",
+    "sitemap.xml": "ae1c6e0073c023220854f7dc891c24bd999a9e82e799cbb2f4b41c0a33ccccae",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "97af3487c7d0e6c997b9a6e8427a75ba67ff4786548c03aa54d6b663d7321f27",
+    "robots.txt": "8d6b7809f3f974f10f7607387fbd5c658b355011a7cfddb833210b57dfe641b4",
+    "c975e8a5aa02214170d0e9ea89dcd4cd.txt": "3986d444217e1292a16ee7dd052f18b0e6ea582c877a22c463009e7e52ea5f48"
+  },
+  "revision": "271af17f7b791e391670d179f0c47122dd81f2d58093e9759999577558b6e8fe"
+}
